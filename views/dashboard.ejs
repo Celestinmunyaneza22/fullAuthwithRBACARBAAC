@@ -1,0 +1,14 @@
+<link rel="stylesheet" href="/css/style.css">
+<div class="container dashboard">
+  <h2>Dashboard</h2>
+
+  <p><strong>User ID:</strong> <%= user.id %></p>
+  <p><strong>Role:</strong> <%= user.role %></p>
+
+  <% if (user.role === "admin") { %>
+    <a href="/admin">Admin Panel</a>
+  <% } %>
+
+  <a href="/edit/<%= user.id %>">Edit My Profile</a>
+  <a href="/logout">Logout</a>
+</div>

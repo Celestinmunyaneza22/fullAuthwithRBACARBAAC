@@ -1,0 +1,17 @@
+<link rel="stylesheet" href="/css/style.css">
+<div class="container">
+  <h2>Register</h2>
+  <form action="/register" method="POST">
+    <input name="username" placeholder="Username" required>
+    <input name="email" placeholder="Email" required>
+    <input name="password" type="password" placeholder="Password" required>
+
+    <select name="role">
+      <option value="user">User</option>
+      <option value="admin">Admin</option>
+    </select>
+
+    <button type="submit">Register</button>
+  </form>
+  <a href="/login">Already have account? Login</a>
+</div>
